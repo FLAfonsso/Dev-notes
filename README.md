@@ -2,12 +2,6 @@
 
 Aplicação web de notas feita com **HTML, CSS e JavaScript puro**. É possível criar, editar, fixar, duplicar, excluir, buscar e exportar notas em CSV. Os dados ficam salvos no navegador através do `localStorage`.
 
-## 📸 Preview
-
-> Adicione aqui um print ou GIF do projeto.
->
-> `![DevNotes](./assets/preview.png)`
-
 ## 🚀 Funcionalidades
 
 - ✅ Adicionar notas (botão "+" ou tecla **Enter**)
